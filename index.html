@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Card Gallery & FAQ - Srujal Patel</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #d0dbf0;
+    padding: 20px;
+    color: #333;
+  }
+
+  h1, h2 {
+    text-align: center;
+    color: #4c6faf;
+  }
+
+  nav {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 0 8px;
+    padding: 8px 16px;
+    background-color: #4c6faf;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+  }
+
+  nav a:hover,
+  nav a.active {
+    background-color: #3666a1;
+  }
+
+  .card-container {
+    display: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .card-container:target {
+    display: flex;
+  }
+
+  .card {
+    background: white;
+    flex: 1 1 300px;
+    max-width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 3px 5px rgba(0,0,0,0.1);
+    padding: 20px;
+  }
+
+  .card h3 {
+    text-align: center;
+    color: #4c6faf;
+  }
+
+  .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+  }
+
+  .faq-section {
+    max-width: 800px;
+    margin: 40px auto;
+  }
+
+  .faq {
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    overflow: hidden;
+  }
+
+  .faq-question {
+    width: 100%;
+    text-align: left;
+    padding: 12px 15px;
+    background-color: #4c6faf;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+  .faq-question:hover {
+    background-color: #3666a1;
+  }
+
+  .faq-answer {
+    padding: 10px 15px;
+    background-color: #f9f9f9;
+    display: none;
+  }
+
+  .faq-answer p {
+    margin: 5px 0;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #555;
+  }
+</style>
+</head>
+<body>
+
+<h1>Card Gallery</h1>
+
+<nav>
+  <a href="#page1" id="link1">Page 1</a>
+  <a href="#page2" id="link2">Page 2</a>
+  <a href="#page3" id="link3">Page 3</a>
+</nav>
+
+<div class="pages">
+  <!-- Page 1 -->
+  <div class="card-container" id="page1">
+    <div class="card">
+      <h3>Mountain Escape</h3>
+      <img src="https://images.pexels.com/photos/414171/pexels-photo-414171.jpeg" alt="Mountain">
+    </div>
+    <div class="card">
+      <h3>Serene Lake</h3>
+      <img src="https://images.pexels.com/photos/358574/pexels-photo-358574.jpeg" alt="Lake">
+    </div>
+    <div class="card">
+      <h3>Sunset Bliss</h3>
+      <img src="https://images.pexels.com/photos/66997/pexels-photo-66997.jpeg" alt="Sunset">
+    </div>
+  </div>
+
+  <!-- Page 2 -->
+  <div class="card-container" id="page2">
+    <div class="card">
+      <h3>City Lights</h3>
+      <img src="https://images.pexels.com/photos/459225/pexels-photo-459225.jpeg" alt="City">
+    </div>
+    <div class="card">
+      <h3>Forest Trail</h3>
+      <img src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg" alt="Forest">
+    </div>
+    <div class="card">
+      <h3>Desert Dunes</h3>
+      <img src="https://images.pexels.com/photos/355948/pexels-photo-355948.jpeg" alt="Desert">
+    </div>
+  </div>
+
+  <!-- Page 3 -->
+  <div class="card-container" id="page3">
+    <div class="card">
+      <h3>Ocean Waves</h3>
+      <img src="https://images.pexels.com/photos/210186/pexels-photo-210186.jpeg" alt="Ocean Waves">
+    </div>
+    <div class="card">
+      <h3>Blooming Flowers</h3>
+      <img src="https://images.pexels.com/photos/34950/pexels-photo.jpg" alt="Flowers">
+    </div>
+    <div class="card">
+      <h3>Snow Peaks</h3>
+      <img src="https://images.pexels.com/photos/1108099/pexels-photo-1108099.jpeg" alt="Snow Peaks">
+    </div>
+  </div>
+</div>
+
+<h2>Frequently Asked Questions</h2>
+<div class="faq-section">
+  <div class="faq">
+    <button class="faq-question">How do I navigate between pages?</button>
+    <div class="faq-answer">
+      <p>Click on the Page links above. The cards for that page will appear below.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-question">Can I interact with each card?</button>
+    <div class="faq-answer">
+      <p>Yes! Each card has a simple hover effect to highlight it.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-question">How is this page responsive?</button>
+    <div class="faq-answer">
+      <p>The cards adjust their size for tablets and phones automatically.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-question">Who created this page?</button>
+    <div class="faq-answer">
+      <p>This page was made by Srujal Patel.</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  &copy; 2025 Srujal Patel
+</footer>
+
+<script>
+  function highlightCurrentPage() {
+    const hash = window.location.hash || "#page1";
+    const links = { "#page1":"link1", "#page2":"link2", "#page3":"link3" };
+    Object.values(links).forEach(id => document.getElementById(id).classList.remove("active"));
+    const activeLinkId = links[hash];
+    if(activeLinkId) document.getElementById(activeLinkId).classList.add("active");
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll(".faq-question").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const answer = btn.nextElementSibling;
+        const isOpen = answer.style.display === "block";
+        document.querySelectorAll(".faq-answer").forEach(a => a.style.display = "none");
+        answer.style.display = isOpen ? "none" : "block";
+      });
+    });
+    highlightCurrentPage();
+  });
+  window.addEventListener("hashchange", highlightCurrentPage);
+</script>
+
+</body>
+</html>
